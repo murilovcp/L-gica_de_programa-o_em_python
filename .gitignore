@@ -1,0 +1,5 @@
+#Ambiente Virtual
+.venv/
+
+#Configurações de PyCharm
+.idea/
